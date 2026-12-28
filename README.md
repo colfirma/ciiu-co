@@ -87,6 +87,7 @@ npm publish
 
 ## Related
 
+- [Colfirma](https://colfirma.com/en) — uses this package in production; browse Colombian companies by CIIU activity in its [company database](https://colfirma.com/en/company-database)
 - [ciiu.co](https://ciiu.co) — the project that curates this dataset
 - [ciiu-arl](https://www.npmjs.com/package/ciiu-arl) — the former standalone risk package, merged into ciiu-co v1.1.0 and deprecated
 
